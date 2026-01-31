@@ -1,0 +1,13 @@
+{
+  "name": "cotador-hapvida-api",
+  "version": "1.0.0",
+  "description": "API para automação do Cotador Simplificado - Hapvida",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.6.1"
+  }
+}
